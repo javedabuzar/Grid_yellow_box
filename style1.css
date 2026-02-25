@@ -1,0 +1,30 @@
+body{
+    background:#eee;
+    font-family:Arial;
+}
+
+.container{
+    width:90%;
+    margin:50px auto;
+}
+
+.row{
+    display:flex;
+    justify-content:center;
+    margin-bottom:15px;
+    gap:15px;
+}
+
+.box{
+    background:#f5c400;
+    color:white;
+    font-size:20px;
+    text-align:center;
+    padding:20px 0;
+    flex:1;
+}
+
+.small{
+    padding:10px 0;
+    font-size:16px;
+}
